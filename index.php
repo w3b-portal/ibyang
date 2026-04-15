@@ -191,7 +191,7 @@ $initial_data = file_exists($file) ? file_get_contents($file) : '[]';
             list.innerHTML += `
                 <tr>
                     <td class="product-name">${p.name}</td>
-                    <td><span class="price-tag">₱${parseFloat(p.price).toFixed(2)}</span></td>
+                    <td><span class="price-tag">${parseFloat(p.price).toFixed(2)}</span></td>
                     <td style="text-align: right;">
                         <button class="btn" style="background:none; color:var(--text-dim)" onclick="requestEdit('${p.id}')">✏️</button>
                         <button class="btn" style="background:none; color:var(--text-dim)" onclick="requestDelete('${p.id}')">🗑️</button>
